@@ -1,0 +1,98 @@
+[
+  [
+    "qinglengfengbao/ashare-market-base",
+    "9000debd4042a5438a97e1b3a323156407213b55",
+    {
+      "type": "file",
+      "oid": "942810cb6808fefe05da891a407ba180a5a8c4b2",
+      "size": 737338,
+      "lfs": {
+        "oid": "021a6c8ae9f044881f8ff0f70bad4a3f6464f23d04fc3df7aadae55963ef08b8",
+        "size": 737338,
+        "pointerSize": 131
+      },
+      "xetHash": "9899270890fc3981204a30da2aae523e44d84543e1f0cfb8242be10e3cec47a4",
+      "path": "base/adj_factor.parquet"
+    }
+  ],
+  [
+    "qinglengfengbao/ashare-market-base",
+    "9000debd4042a5438a97e1b3a323156407213b55",
+    {
+      "type": "file",
+      "oid": "158177e9e07761fbb62fa64130f59b8aa9f3c14b",
+      "size": 288733817,
+      "lfs": {
+        "oid": "2cb5bdafc18f7c690e1fdb1bcfcf4d342a6dbc73d5c42df64dd21e2ad5f4a363",
+        "size": 288733817,
+        "pointerSize": 134
+      },
+      "xetHash": "155c957b88e500790278afc328e7a8ed54f09e33db67a4b058b5a50212f46a65",
+      "path": "base/daily.parquet"
+    }
+  ],
+  [
+    "qinglengfengbao/ashare-market-base",
+    "9000debd4042a5438a97e1b3a323156407213b55",
+    {
+      "type": "file",
+      "oid": "ad9d3be892d986d24b508bec28cc948a46d18c9c",
+      "size": 28701900,
+      "lfs": {
+        "oid": "261a3b748c8389afa280300fb77cae6b336c96cace57a7fb5e32b0516c18ca64",
+        "size": 28701900,
+        "pointerSize": 133
+      },
+      "xetHash": "6e6d73ad5edcc55d684e995fd072d9b0c2fd810142b01b6d41d399d08215c12c",
+      "path": "base/fundamentals.parquet"
+    }
+  ],
+  [
+    "qinglengfengbao/ashare-market-base",
+    "9000debd4042a5438a97e1b3a323156407213b55",
+    {
+      "type": "file",
+      "oid": "b286c30646772b8f740ef3b3bad353a2491c4396",
+      "size": 88722,
+      "lfs": {
+        "oid": "01c7faf3660dd5cf696d428919e3ddcfaab597e3890fd40a7aeefcae2cee4036",
+        "size": 88722,
+        "pointerSize": 130
+      },
+      "xetHash": "e8ec7d3a893fc8f27208497c2903e71558af27fe9e512299e9573b69ce23053b",
+      "path": "base/stock_basic.parquet"
+    }
+  ],
+  [
+    "qinglengfengbao/ashare-market-base",
+    "9000debd4042a5438a97e1b3a323156407213b55",
+    {
+      "type": "file",
+      "oid": "1d8c177a664c32c85416cc780d9e9de38713b3a7",
+      "size": 315908654,
+      "lfs": {
+        "oid": "e94d2590d8d408d99b20cac2add32422325bd459cf553e192a9ba12bbc7c9e63",
+        "size": 315908654,
+        "pointerSize": 134
+      },
+      "xetHash": "cdd10572d910167d96c848666a09ca94a7d0637c298211e9cb471957928b9a72",
+      "path": "base/valuation.parquet"
+    }
+  ],
+  [
+    "kinokokkaa/ashare-shsz-market-data",
+    "b6743cfbd45a92fa17c55e542c9a028688d4ecd1",
+    {
+      "type": "file",
+      "oid": "67c66c94cb1ca8086764a8ffc6b8c449eebee5c4",
+      "size": 9634199,
+      "lfs": {
+        "oid": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+        "size": 9634199,
+        "pointerSize": 132
+      },
+      "xetHash": "a29d42430bf5e33025fe822061cc4f8762011a052ed3a913cbead2cc5c987940",
+      "path": "data/sources/shenwan_industry.zip"
+    }
+  ]
+]

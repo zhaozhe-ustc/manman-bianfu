@@ -1,0 +1,2 @@
+V5_tests/cache/daily.parquet filter=lfs diff=lfs merge=lfs -text
+V5_tests/cache/valuation.parquet filter=lfs diff=lfs merge=lfs -text

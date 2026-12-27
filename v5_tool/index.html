@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>慢慢变富 · V5 持仓助手</title><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body>
+<header><div class="wrap head">
+<div class="brand"><svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12" fill="#87e2c2"/><path d="M10 29V22M19 29V16M28 29V10" fill="none" stroke="#123e41" stroke-width="4.5" stroke-linecap="round"/></svg>慢慢变富 <span>V5 持仓助手</span></div>
+<div class="actions"><button data-act="edit">编辑持仓与现金</button><button data-act="fill">登记成交</button><button class="mint" id="refresh" data-act="refresh">更新收盘数据</button></div></div></header>
+<main class="wrap">
+<div id="message" role="status"></div>
+<div class="title"><div><small id="day">本地账户</small><h1 id="heading">正在读取持仓…</h1></div>
+<div class="actions"><a href="/rules" target="_blank" rel="noopener">正式规则 ↗</a><button data-act="export">导出计划 ↓</button></div></div>
+<div id="metrics"></div><div id="notice"></div>
+<nav id="tabs" aria-label="账户视图"></nav>
+<div id="body"></div>
+<footer>本机保存 · 仅生成模拟计划，不会提交委托。操作前请核对券商余额、公告、交易权限和实际报价。　<button class="link" data-act="stop">退出本机服务</button></footer>
+</main>
+<dialog id="dlg"><div class="dhead"><h2 id="dialogtitle"></h2><button data-act="close" aria-label="关闭">×</button></div>
+<form id="editor"><div id="fields"></div><div id="error" role="alert"></div><div class="actions" id="formbuttons"><button type="button" data-act="close">取消</button><button class="primary" id="submit">保存</button></div></form></dialog>
+</body></html>
